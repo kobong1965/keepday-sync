@@ -569,15 +569,15 @@
   "custom_platforms": {},
   "completions": {
     "2026-12-18": {
-      "acc_a0cffa15::0": 1,
-      "acc_a0cffa15::2": 1,
-      "acc_f14c6ec9::2": true,
-      "acc_google_a::1": true,
-      "acc_f14c6ec9::0": true,
       "acc_google_a::2": true,
-      "acc_google_a::0": true,
       "acc_a0cffa15::1": 1,
-      "acc_f14c6ec9::1": true
+      "acc_google_a::1": true,
+      "acc_f14c6ec9::2": true,
+      "acc_f14c6ec9::0": true,
+      "acc_google_a::0": true,
+      "acc_f14c6ec9::1": true,
+      "acc_a0cffa15::0": 1,
+      "acc_a0cffa15::2": 1
     },
     "2026-12-19": {
       "pub::acc_2a82b10c": 3,
@@ -589,19 +589,19 @@
   },
   "completion_meta": {
     "2026-12-18": {
-      "acc_a0cffa15::0": {
-        "value": 1,
-        "ts": 1797595772.9560902
-      },
-      "acc_a0cffa15::2": {
-        "value": 1,
-        "ts": 1797595773.8606284
-      },
-      "acc_f14c6ec9::2": {
+      "acc_google_a::2": {
         "value": true,
         "ts": 1.0
       },
+      "acc_a0cffa15::1": {
+        "value": 1,
+        "ts": 1797595774.070441
+      },
       "acc_google_a::1": {
+        "value": true,
+        "ts": 1.0
+      },
+      "acc_f14c6ec9::2": {
         "value": true,
         "ts": 1.0
       },
@@ -609,11 +609,11 @@
         "value": true,
         "ts": 1.0
       },
-      "acc_google_a::2": {
+      "acc_google_a::0": {
         "value": true,
         "ts": 1.0
       },
-      "acc_google_a::0": {
+      "acc_f14c6ec9::1": {
         "value": true,
         "ts": 1.0
       },
@@ -621,31 +621,23 @@
         "value": 0,
         "ts": 1797597130.8201332
       },
-      "acc_a0cffa15::1": {
+      "acc_a0cffa15::0": {
         "value": 1,
-        "ts": 1797595774.070441
+        "ts": 1797595772.9560902
       },
-      "acc_f14c6ec9::1": {
-        "value": true,
-        "ts": 1.0
+      "acc_a0cffa15::2": {
+        "value": 1,
+        "ts": 1797595773.8606284
       }
     },
     "2026-12-19": {
-      "acc_a0cffa15::0": {
-        "value": 0,
-        "ts": 1797666230.2831366
-      },
-      "acc_a0cffa15::2": {
-        "value": 0,
-        "ts": 1797666230.8092957
+      "pub::acc_2a82b10c": {
+        "value": 3,
+        "ts": 1797668518.8665836
       },
       "acc_a0cffa15::1": {
         "value": 0,
         "ts": 1797666230.5326223
-      },
-      "pub::acc_2a82b10c": {
-        "value": 3,
-        "ts": 1797668518.8665836
       },
       "pub::acc_1df8cdb6": {
         "value": 3,
@@ -659,9 +651,17 @@
         "value": 3,
         "ts": 1797614179.0227158
       },
+      "acc_a0cffa15::0": {
+        "value": 0,
+        "ts": 1797666230.2831366
+      },
       "acc_f14c6ec9::0": {
         "value": 1,
         "ts": 1797666819.5520291
+      },
+      "acc_a0cffa15::2": {
+        "value": 0,
+        "ts": 1797666230.8092957
       }
     }
   }
