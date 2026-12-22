@@ -484,35 +484,35 @@
   "custom_platforms": {},
   "completions": {
     "2026-12-18": {
-      "acc_google_a::1": true,
-      "acc_f14c6ec9::1": true,
       "acc_a0cffa15::0": 1,
-      "acc_google_a::2": true,
+      "acc_a0cffa15::2": 1,
       "acc_f14c6ec9::2": true,
-      "acc_google_a::0": true,
-      "acc_f14c6ec9::0": true,
       "acc_a0cffa15::1": 1,
-      "acc_a0cffa15::2": 1
+      "acc_f14c6ec9::1": true,
+      "acc_google_a::0": true,
+      "acc_google_a::2": true,
+      "acc_f14c6ec9::0": true,
+      "acc_google_a::1": true
     },
     "2026-12-19": {
-      "pub::acc_2a82b10c": 3,
-      "acc_f14c6ec9::1": 1,
       "acc_a0cffa15::0": 1,
-      "acc_f14c6ec9::2": 1,
-      "pub::acc_1df8cdb6": 3,
-      "acc_f14c6ec9::0": 1,
       "pub::acc_4c2816a1": 3,
+      "acc_a0cffa15::2": 1,
+      "acc_f14c6ec9::2": 1,
       "acc_a0cffa15::1": 1,
-      "acc_a0cffa15::2": 1
+      "acc_f14c6ec9::1": 1,
+      "pub::acc_2a82b10c": 3,
+      "acc_f14c6ec9::0": 1,
+      "pub::acc_1df8cdb6": 3
     },
     "2026-12-20": {
-      "pub::acc_1df8cdb6": 3,
-      "acc_f14c6ec9::0": 1,
       "pub::acc_2a82b10c": 3,
-      "acc_f14c6ec9::1": 1,
       "pub::acc_4c2816a1": 3,
       "acc_a0cffa15::0": 1,
-      "acc_a0cffa15::1": 1
+      "acc_f14c6ec9::0": 1,
+      "acc_a0cffa15::1": 1,
+      "acc_f14c6ec9::1": 1,
+      "pub::acc_1df8cdb6": 3
     },
     "2026-12-22": {
       "acc_a0cffa15::0": 1
@@ -520,35 +520,19 @@
   },
   "completion_meta": {
     "2026-12-18": {
-      "pub::acc_f14c6ec9": {
-        "value": 0,
-        "ts": 1797597130.8201332
-      },
-      "acc_google_a::1": {
-        "value": true,
-        "ts": 1.0
-      },
-      "acc_f14c6ec9::1": {
-        "value": true,
-        "ts": 1.0
-      },
       "acc_a0cffa15::0": {
         "value": 1,
         "ts": 1797595772.9560902
       },
-      "acc_google_a::2": {
-        "value": true,
-        "ts": 1.0
+      "pub::acc_f14c6ec9": {
+        "value": 0,
+        "ts": 1797597130.8201332
+      },
+      "acc_a0cffa15::2": {
+        "value": 1,
+        "ts": 1797595773.8606284
       },
       "acc_f14c6ec9::2": {
-        "value": true,
-        "ts": 1.0
-      },
-      "acc_google_a::0": {
-        "value": true,
-        "ts": 1.0
-      },
-      "acc_f14c6ec9::0": {
         "value": true,
         "ts": 1.0
       },
@@ -556,69 +540,73 @@
         "value": 1,
         "ts": 1797595774.070441
       },
-      "acc_a0cffa15::2": {
-        "value": 1,
-        "ts": 1797595773.8606284
+      "acc_f14c6ec9::1": {
+        "value": true,
+        "ts": 1.0
+      },
+      "acc_google_a::0": {
+        "value": true,
+        "ts": 1.0
+      },
+      "acc_google_a::2": {
+        "value": true,
+        "ts": 1.0
+      },
+      "acc_f14c6ec9::0": {
+        "value": true,
+        "ts": 1.0
+      },
+      "acc_google_a::1": {
+        "value": true,
+        "ts": 1.0
       }
     },
     "2026-12-19": {
-      "pub::acc_2a82b10c": {
-        "value": 3,
-        "ts": 1797668518.8665836
-      },
-      "acc_f14c6ec9::1": {
-        "value": 1,
-        "ts": 1797666784.4528155
-      },
       "acc_a0cffa15::0": {
         "value": 1,
         "ts": 1797672818.2972739
-      },
-      "acc_f14c6ec9::2": {
-        "value": 1,
-        "ts": 1797679849.4888868
-      },
-      "pub::acc_1df8cdb6": {
-        "value": 3,
-        "ts": 1797614176.4962268
-      },
-      "acc_f14c6ec9::0": {
-        "value": 1,
-        "ts": 1797666819.5520291
       },
       "pub::acc_4c2816a1": {
         "value": 3,
         "ts": 1797614179.0227158
       },
-      "acc_a4899583::0": {
-        "value": 0,
-        "ts": 1797679829.5743024
+      "acc_a0cffa15::2": {
+        "value": 1,
+        "ts": 1797679852.821462
+      },
+      "acc_f14c6ec9::2": {
+        "value": 1,
+        "ts": 1797679849.4888868
       },
       "acc_a0cffa15::1": {
         "value": 1,
         "ts": 1797673172.1147485
       },
-      "acc_a0cffa15::2": {
+      "acc_f14c6ec9::1": {
         "value": 1,
-        "ts": 1797679852.821462
-      }
-    },
-    "2026-12-20": {
-      "pub::acc_1df8cdb6": {
-        "value": 3,
-        "ts": 1797769816.5057154
+        "ts": 1797666784.4528155
       },
-      "acc_f14c6ec9::0": {
-        "value": 1,
-        "ts": 1797747782.9496403
+      "acc_a4899583::0": {
+        "value": 0,
+        "ts": 1797679829.5743024
       },
       "pub::acc_2a82b10c": {
         "value": 3,
-        "ts": 1797769815.7761493
+        "ts": 1797668518.8665836
       },
-      "acc_f14c6ec9::1": {
+      "acc_f14c6ec9::0": {
         "value": 1,
-        "ts": 1797747108.5893493
+        "ts": 1797666819.5520291
+      },
+      "pub::acc_1df8cdb6": {
+        "value": 3,
+        "ts": 1797614176.4962268
+      }
+    },
+    "2026-12-20": {
+      "pub::acc_2a82b10c": {
+        "value": 3,
+        "ts": 1797769815.7761493
       },
       "pub::acc_4c2816a1": {
         "value": 3,
@@ -628,12 +616,28 @@
         "value": 1,
         "ts": 1797747785.9374073
       },
+      "acc_f14c6ec9::0": {
+        "value": 1,
+        "ts": 1797747782.9496403
+      },
       "acc_a0cffa15::1": {
         "value": 1,
         "ts": 1797747109.7586172
+      },
+      "acc_f14c6ec9::1": {
+        "value": 1,
+        "ts": 1797747108.5893493
+      },
+      "pub::acc_1df8cdb6": {
+        "value": 3,
+        "ts": 1797769816.5057154
       }
     },
     "2026-12-22": {
+      "acc_a0cffa15::1": {
+        "value": 0,
+        "ts": 1797941703.5595548
+      },
       "acc_a0cffa15::0": {
         "value": 1,
         "ts": 1797940643.8813627
