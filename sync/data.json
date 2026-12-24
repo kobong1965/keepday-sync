@@ -398,81 +398,85 @@
       "name": "4号机",
       "note": "",
       "active": true,
-      "updated_at": 1797613790.2639482,
+      "updated_at": 1798142369.1473532,
       "items": [
         {
-          "id": "acc_4c2816a1",
-          "platform": "tiktok",
-          "mode": "daily",
-          "start_date": "2026-12-19",
+          "id": "acc_8606cea5",
+          "platform": "google",
+          "mode": "nurture",
+          "start_date": "2026-12-25",
           "note": "",
           "nurture_days": 7,
           "nurture_plans": {
             "0": {
               "stage": "首登静置",
-              "redline": "拔国内卡、固定住宅 IP、不改资料",
+              "redline": "不改密码/邮箱/2FA/设备",
               "tasks": [
-                "核查真机语言/时区/IP 无泄露",
-                "登录 TK 静置 3–5 分钟退出"
+                "核查固定 IP 纯净度，关闭自动切节点",
+                "导入 2FA 到本地验证器",
+                "首次登录 Gmail，绑手机点跳过"
               ]
             },
             "1": {
-              "stage": "垂直打标签",
-              "redline": "不发视频、不挂车、不狂关注",
+              "stage": "静置认设备",
+              "redline": "不改安全项、不换区",
               "tasks": [
-                "刷 For You 30 分钟，同行完播+点赞 5–8 个",
-                "收藏 1–2 条同行视频"
+                "Gmail 收发 1 封正常信",
+                "刷 YouTube 3–5 分钟点 1 赞",
+                "Google 搜 2 个日常词"
               ]
             },
             "2": {
-              "stage": "强化标签",
-              "redline": "不切 IP、不跨设备",
+              "stage": "静置认设备",
+              "redline": "不清缓存、不跨区混登",
               "tasks": [
-                "刷 For You 30 分钟，搜行业词互动 1–2 条评论"
+                "保持固定 IP 在线，收发 1 封正常信",
+                "轻度浏览 YouTube 3–5 分钟"
               ]
             },
             "3": {
-              "stage": "完善资料",
-              "redline": "Bio 暂不挂外链",
+              "stage": "换辅助邮箱",
+              "redline": "不与其他号共用辅助邮箱",
               "tasks": [
-                "改头像、昵称与英文 Bio",
-                "确认推荐页 ≥70% 垂直同行"
+                "换绑独立辅助邮箱并收码确认"
               ]
             },
             "4": {
-              "stage": "巩固活跃",
-              "redline": "不反复改资料",
+              "stage": "重置 2FA",
+              "redline": "离线保存新密钥与备用码",
               "tasks": [
-                "刷垂直内容 20 分钟并查系统通知无违规"
+                "重置 2FA 密钥并删除旧条目",
+                "生成并保存 10 组备用码"
               ]
             },
             "5": {
-              "stage": "首条原创测流",
-              "redline": "严禁搬运、暂不挂车",
+              "stage": "修改密码",
+              "redline": "每号独立强密码",
               "tasks": [
-                "发第 1 条原创实拍测试视频"
+                "修改登录密码并登记台账"
               ]
             },
             "6": {
-              "stage": "复核流量池",
-              "redline": "0–10 播放立即排查环境",
+              "stage": "清理旧设备",
+              "redline": "检查无自动转发后门",
               "tasks": [
-                "核查播放 200+ 且 For You > 60%",
-                "发第 2 条原创测试视频"
+                "退出陌生旧设备",
+                "检查第三方授权与 Gmail 转发设置"
               ]
             },
             "7": {
-              "stage": "养号完成",
-              "redline": "可切为定时发布模式",
+              "stage": "开启 Passkey",
+              "redline": "多号不共用同一手机号",
               "tasks": [
-                "复核流量正常，完成养号"
+                "删除号商旧手机",
+                "开启本机通行密钥 Passkey"
               ]
             },
             "maintain": {
               "stage": "日常维护",
-              "redline": "固定一机一 IP",
+              "redline": "保持固定 IP 在线",
               "tasks": [
-                "发今日原创并核查 For You 占比"
+                "检查收件箱无异常提醒"
               ]
             }
           },
@@ -480,7 +484,7 @@
           "publish_label": "定时发布视频",
           "publish_note": "",
           "active": true,
-          "updated_at": 1797613790.2639482
+          "updated_at": 1798142369.1473532
         }
       ],
       "tasks": []
