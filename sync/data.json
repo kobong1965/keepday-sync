@@ -206,7 +206,7 @@
       "name": "1号机",
       "note": "",
       "active": true,
-      "updated_at": 1797613779.9234614,
+      "updated_at": 1798142350.2543857,
       "items": [
         {
           "id": "acc_2a82b10c",
@@ -289,6 +289,92 @@
           "publish_note": "",
           "active": true,
           "updated_at": 1797613779.9234614
+        },
+        {
+          "id": "acc_ad2f810c",
+          "platform": "google",
+          "mode": "nurture",
+          "start_date": "2026-12-25",
+          "note": "",
+          "nurture_days": 7,
+          "nurture_plans": {
+            "0": {
+              "stage": "首登静置",
+              "redline": "不改密码/邮箱/2FA/设备",
+              "tasks": [
+                "核查固定 IP 纯净度，关闭自动切节点",
+                "导入 2FA 到本地验证器",
+                "首次登录 Gmail，绑手机点跳过"
+              ]
+            },
+            "1": {
+              "stage": "静置认设备",
+              "redline": "不改安全项、不换区",
+              "tasks": [
+                "Gmail 收发 1 封正常信",
+                "刷 YouTube 3–5 分钟点 1 赞",
+                "Google 搜 2 个日常词"
+              ]
+            },
+            "2": {
+              "stage": "静置认设备",
+              "redline": "不清缓存、不跨区混登",
+              "tasks": [
+                "保持固定 IP 在线，收发 1 封正常信",
+                "轻度浏览 YouTube 3–5 分钟"
+              ]
+            },
+            "3": {
+              "stage": "换辅助邮箱",
+              "redline": "不与其他号共用辅助邮箱",
+              "tasks": [
+                "换绑独立辅助邮箱并收码确认"
+              ]
+            },
+            "4": {
+              "stage": "重置 2FA",
+              "redline": "离线保存新密钥与备用码",
+              "tasks": [
+                "重置 2FA 密钥并删除旧条目",
+                "生成并保存 10 组备用码"
+              ]
+            },
+            "5": {
+              "stage": "修改密码",
+              "redline": "每号独立强密码",
+              "tasks": [
+                "修改登录密码并登记台账"
+              ]
+            },
+            "6": {
+              "stage": "清理旧设备",
+              "redline": "检查无自动转发后门",
+              "tasks": [
+                "退出陌生旧设备",
+                "检查第三方授权与 Gmail 转发设置"
+              ]
+            },
+            "7": {
+              "stage": "开启 Passkey",
+              "redline": "多号不共用同一手机号",
+              "tasks": [
+                "删除号商旧手机",
+                "开启本机通行密钥 Passkey"
+              ]
+            },
+            "maintain": {
+              "stage": "日常维护",
+              "redline": "保持固定 IP 在线",
+              "tasks": [
+                "检查收件箱无异常提醒"
+              ]
+            }
+          },
+          "publish_target": 3,
+          "publish_label": "定时发布视频",
+          "publish_note": "",
+          "active": true,
+          "updated_at": 1798142350.2543857
         }
       ],
       "tasks": []
