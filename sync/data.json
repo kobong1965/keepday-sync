@@ -488,6 +488,15 @@
         }
       ],
       "tasks": []
+    },
+    {
+      "id": "grp_2ed70c21",
+      "name": "6号机",
+      "note": "",
+      "active": true,
+      "updated_at": 1798142381.3919156,
+      "items": [],
+      "tasks": []
     }
   ],
   "deleted_groups": {
