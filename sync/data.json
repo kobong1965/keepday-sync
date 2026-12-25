@@ -106,7 +106,7 @@
       "name": "5号机",
       "note": "",
       "active": true,
-      "updated_at": 1797596746.3441553,
+      "updated_at": 1798188551.8967173,
       "items": [
         {
           "id": "acc_a0cffa15",
@@ -197,6 +197,88 @@
           "publish_note": "",
           "active": true,
           "updated_at": 1797594090.656093
+        },
+        {
+          "id": "acc_6111b8be",
+          "platform": "tiktok",
+          "mode": "nurture",
+          "start_date": "2026-12-25",
+          "note": "",
+          "nurture_days": 7,
+          "nurture_plans": {
+            "0": {
+              "stage": "首登静置",
+              "redline": "拔国内卡、固定住宅 IP、不改资料",
+              "tasks": [
+                "核查真机语言/时区/IP 无泄露",
+                "登录 TK 静置 3–5 分钟退出"
+              ]
+            },
+            "1": {
+              "stage": "垂直打标签",
+              "redline": "不发视频、不挂车、不狂关注",
+              "tasks": [
+                "刷 For You 30 分钟，同行完播+点赞 5–8 个",
+                "收藏 1–2 条同行视频"
+              ]
+            },
+            "2": {
+              "stage": "强化标签",
+              "redline": "不切 IP、不跨设备",
+              "tasks": [
+                "刷 For You 30 分钟，搜行业词互动 1–2 条评论"
+              ]
+            },
+            "3": {
+              "stage": "完善资料",
+              "redline": "Bio 暂不挂外链",
+              "tasks": [
+                "改头像、昵称与英文 Bio",
+                "确认推荐页 ≥70% 垂直同行"
+              ]
+            },
+            "4": {
+              "stage": "巩固活跃",
+              "redline": "不反复改资料",
+              "tasks": [
+                "刷垂直内容 20 分钟并查系统通知无违规"
+              ]
+            },
+            "5": {
+              "stage": "首条原创测流",
+              "redline": "严禁搬运、暂不挂车",
+              "tasks": [
+                "发第 1 条原创实拍测试视频"
+              ]
+            },
+            "6": {
+              "stage": "复核流量池",
+              "redline": "0–10 播放立即排查环境",
+              "tasks": [
+                "核查播放 200+ 且 For You > 60%",
+                "发第 2 条原创测试视频"
+              ]
+            },
+            "7": {
+              "stage": "养号完成",
+              "redline": "可切为定时发布模式",
+              "tasks": [
+                "复核流量正常，完成养号"
+              ]
+            },
+            "maintain": {
+              "stage": "日常维护",
+              "redline": "固定一机一 IP",
+              "tasks": [
+                "发今日原创并核查 For You 占比"
+              ]
+            }
+          },
+          "publish_target": 3,
+          "publish_label": "定时发布视频",
+          "publish_note": "",
+          "active": true,
+          "updated_at": 1798188551.8967173
         }
       ],
       "tasks": []
