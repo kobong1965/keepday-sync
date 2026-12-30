@@ -106,7 +106,7 @@
       "name": "5号机",
       "note": "",
       "active": true,
-      "updated_at": 1798188652.8754275,
+      "updated_at": 1798611706.919102,
       "items": [
         {
           "id": "acc_6111b8be",
@@ -189,6 +189,133 @@
           "publish_note": "",
           "active": true,
           "updated_at": 1798188551.8967173
+        },
+        {
+          "id": "acc_b432fc5d",
+          "platform": "instagram",
+          "mode": "nurture",
+          "start_date": "2026-12-30",
+          "note": "",
+          "nurture_days": 14,
+          "nurture_plans": {
+            "0": {
+              "stage": "首登静置",
+              "redline": "不改资料/密码、不关注人",
+              "tasks": [
+                "固定住宅 IP 登录 INS 刷 5–10 分钟退出"
+              ]
+            },
+            "1": {
+              "stage": "轻度浏览",
+              "redline": "点赞 < 10，不批量关注",
+              "tasks": [
+                "刷 Reels/Explore 15 分钟，关注 2 个垂直大号"
+              ]
+            },
+            "2": {
+              "stage": "轻度浏览",
+              "redline": "不改安全资料",
+              "tasks": [
+                "刷 Reels 15 分钟，点赞 5–8 次"
+              ]
+            },
+            "3": {
+              "stage": "轻度浏览",
+              "redline": "不批量取关",
+              "tasks": [
+                "刷流 15 分钟并自然评 1–2 条"
+              ]
+            },
+            "4": {
+              "stage": "完善资料",
+              "redline": "Bio 暂不挂外链",
+              "tasks": [
+                "补全头像与英文 Bio"
+              ]
+            },
+            "5": {
+              "stage": "安全核查",
+              "redline": "一天最多改 1 项安全项",
+              "tasks": [
+                "确认开启 2FA 并备份恢复码"
+              ]
+            },
+            "6": {
+              "stage": "首条 Story",
+              "redline": "不发搬运图",
+              "tasks": [
+                "发 1–2 条日常实拍 Story"
+              ]
+            },
+            "7": {
+              "stage": "首条原生帖",
+              "redline": "避开违禁标签",
+              "tasks": [
+                "发第 1 条高清原创图文/Reels"
+              ]
+            },
+            "8": {
+              "stage": "切专业号",
+              "redline": "低频操作",
+              "tasks": [
+                "切专业号并查 Account Status 全绿"
+              ]
+            },
+            "9": {
+              "stage": "保持互动",
+              "redline": "不发硬广私信",
+              "tasks": [
+                "发 1 条 Story，刷 Reels 15 分钟"
+              ]
+            },
+            "10": {
+              "stage": "第 2 条原创",
+              "redline": "保持固定 IP",
+              "tasks": [
+                "发 1 条原创 Reels 观察非粉丝触达"
+              ]
+            },
+            "11": {
+              "stage": "复核推荐",
+              "redline": "异常立即删帖申诉",
+              "tasks": [
+                "查 Insights 非粉丝触达与 Account Status"
+              ]
+            },
+            "12": {
+              "stage": "稳定更新",
+              "redline": "保持真人节奏",
+              "tasks": [
+                "发 1 条原创图文/Reels"
+              ]
+            },
+            "13": {
+              "stage": "小号搜索测",
+              "redline": "不用同设备测",
+              "tasks": [
+                "小号搜用户名确认未 Shadowban"
+              ]
+            },
+            "14": {
+              "stage": "养号完成",
+              "redline": "可切为定时发布模式",
+              "tasks": [
+                "复核全绿完成 INS 养号"
+              ]
+            },
+            "maintain": {
+              "stage": "日常维护",
+              "redline": "定期查 Account Status",
+              "tasks": [
+                "按计划发布并检查账号状态全绿"
+              ]
+            }
+          },
+          "publish_target": 3,
+          "publish_label": "定时发布视频",
+          "publish_note": "",
+          "active": true,
+          "updated_at": 1798611706.919102
         }
       ],
       "tasks": []
